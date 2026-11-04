@@ -1,19 +1,16 @@
+/*
+ * Base
+ * Core library for C/C++ projects.
+ * 
+ * Author: s-ginger / Stepan
+ * License: MIT
+ */
 #ifndef BASE_H
 #define BASE_H
 
-#ifdef __cplusplus
-#include <concepts>
-#include <cstddef>
-#include <cstdint>
-#include <cstdio>
-#include <cstdlib>
-#include <cstring>
-#else
-#include <stddef.h>
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
-#endif
 
 // ---------------------- Типы ----------------------
 typedef int8_t i8;
